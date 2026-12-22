@@ -16,4 +16,4 @@ SAGE is a research tool from TU Delft that turns thousands of intrusion alerts i
 
 ## Outside work
 
-I run the 800m, play a lot of Minecraft, and write datapacks for the server I play on.
+I run the 800m, enjoy playing games, and am learning game development.
