@@ -16,4 +16,6 @@ SAGE is a research tool from TU Delft that turns thousands of intrusion alerts i
 
 ## Outside work
 
-I run the 800m, enjoy playing games, and am learning game development.
+I'm a half-retired 800m runner. It's an event for people who find sprinting too short and distance running too pleasant. My best is 1:46, and half retired means I now run far fewer kilometres but complain about the same amount.
+
+Off the track, I play games and am learning to make them, mostly to find out whose fault the bugs are. I also built an analytics engine for fantasy football, with a thousand-line spec and an exact scoring model, so that I can lose to my friends more accurately.
